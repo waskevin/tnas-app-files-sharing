@@ -1,0 +1,6 @@
+services:
+  files-sharing:
+    image: mcp/filesystem:1.0.2
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
