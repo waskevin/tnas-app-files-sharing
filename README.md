@@ -1,6 +1,5 @@
 # Files Sharing for TerraMaster TOS
 
-
 ## 应用信息
 
 - 上游项目：https://github.com/axeloz/filesharing
@@ -15,10 +14,6 @@ docker run -d --name files-sharing --restart unless-stopped \
 ```
 
 请按上游文档配置持久化目录和端口；仓库不包含密码、令牌或私钥。
-
-## 状态
-
-- 运行证据：`precheck-screenshots/files-sharing/x86_64/reprecheck.png`
 
 ## 应用简介
 
