@@ -1,6 +1,5 @@
 # Files Sharing for TerraMaster TOS
 
-用于 TerraMaster TOS 的容器应用说明与发布准备材料。
 
 ## 应用信息
 
@@ -19,7 +18,4 @@ docker run -d --name files-sharing --restart unless-stopped \
 
 ## 状态
 
-- 本地说明材料已准备；NAS x86_64 预检返回 HTTP 200 并进入 Laravel Authentication 页面。
 - 运行证据：`precheck-screenshots/files-sharing/x86_64/reprecheck.png`
-- TerraMaster 审核：未提交。
-- 本仓库仅用于应用说明与打包准备。
