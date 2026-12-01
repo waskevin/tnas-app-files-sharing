@@ -3,14 +3,14 @@
 ## 应用信息
 
 - 上游项目：https://github.com/axeloz/filesharing
-- Docker 镜像：`axeloz/filesharing:2.14.1`
+- Docker 镜像：`axeloz/filesharing:2.14.1@sha256:a7174db60da6c107c533c9eda97475215fc3f75a135d4037881185a0dde86957`
 - 架构：linux/amd64、linux/arm64（已通过 Docker Hub 多架构标签核验）
 
 ## 运行示例
 
 ```bash
 docker run -d --name files-sharing --restart unless-stopped \
-  -p 10630:80 -v ./data:/app/storage/content -e TZ=Asia/Shanghai axeloz/filesharing:2.14.1
+  -p 10630:80 -v ./data:/app/storage/content -e TZ=Asia/Shanghai axeloz/filesharing:2.14.1@sha256:a7174db60da6c107c533c9eda97475215fc3f75a135d4037881185a0dde86957
 ```
 
 请按上游文档配置持久化目录和端口；仓库不包含密码、令牌或私钥。
