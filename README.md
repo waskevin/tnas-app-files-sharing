@@ -3,21 +3,21 @@
 ## 应用信息
 
 - 上游项目：https://github.com/axeloz/filesharing
-- Docker 镜像：`axeloz/filesharing:latest`
+- Docker 镜像：`axeloz/filesharing:2.14.1`
 - 架构：linux/amd64、linux/arm64（已通过 Docker Hub 多架构标签核验）
 
 ## 运行示例
 
 ```bash
 docker run -d --name files-sharing --restart unless-stopped \
-  -p 8080:80 -v ./data:/app/storage/content -e TZ=Asia/Shanghai axeloz/filesharing:latest
+  -p 10630:80 -v ./data:/app/storage/content -e TZ=Asia/Shanghai axeloz/filesharing:2.14.1
 ```
 
 请按上游文档配置持久化目录和端口；仓库不包含密码、令牌或私钥。
 
 ## 应用简介
 
-本文档说明本应用在 TerraMaster TOS 上的部署与使用方式；具体功能以应用本身及上游项目文档为准。
+Files Sharing 是基于 Laravel 的自托管文件分享服务，可创建带预览和下载链接的文件包；应用数据写入 storage/content 并通过 NAS 目录持久化。TOS 宿主端口为 10630，容器端口为 80。
 
 ## 双架构支持
 

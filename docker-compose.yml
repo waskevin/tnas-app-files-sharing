@@ -1,9 +1,9 @@
 services:
   files-sharing:
-    image: axeloz/filesharing:latest
+    image: axeloz/filesharing:2.14.1
     restart: unless-stopped
     ports:
-      - "8080:80"
+      - "10630:80"
     volumes:
       - ./data:/app/storage/content
     environment:
