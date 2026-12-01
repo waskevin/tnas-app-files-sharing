@@ -1,7 +1,7 @@
 {
   "name": "Files Sharing",
   "source": "https://github.com/axeloz/filesharing",
-  "docker_image": "axeloz/filesharing:2.14.1",
+  "docker_image": "axeloz/filesharing:2.14.1@sha256:a7174db60da6c107c533c9eda97475215fc3f75a135d4037881185a0dde86957",
   "version": "1.0.2",
   "repository": "https://github.com/waskevin/tnas-app-files-sharing",
   "architectures": [
