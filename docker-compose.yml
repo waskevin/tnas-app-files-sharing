@@ -1,6 +1,6 @@
 services:
   files-sharing:
-    image: axeloz/filesharing:2.14.1
+    image: axeloz/filesharing:2.14.1@sha256:a7174db60da6c107c533c9eda97475215fc3f75a135d4037881185a0dde86957
     restart: unless-stopped
     ports:
       - "10630:80"
